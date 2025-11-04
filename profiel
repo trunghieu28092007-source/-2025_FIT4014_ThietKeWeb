@@ -1,0 +1,371 @@
+!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">  
+    <title>Links website</title>
+    <style>
+        body {
+          background-image: url("https://spaces.w3schools.com/images/gbY7XxB8Pzs_2400_3199.jpg");
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+
+        .container {
+          width: 100%;
+          height: 100%;
+          padding-right: 15px;
+          padding-left: 15px;
+          margin-right: auto;
+          margin-left: auto;
+        }
+
+        .image {
+          background-image: url("573623993_1339784627607108_1796956760035631548_n.jpg")
+          background-size: cover;
+          background-position: center;
+          width: 372px;
+          height: 518px;
+          margin: 0 auto;
+          border: 3px ridge #9d9de1;
+        }
+
+        a {
+          font-size: x-large;
+        }
+
+        .w3-border {
+          border: 3px solid #ccc !important;
+        }
+
+        .links-container {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 20px;
+        }
+
+        .links-container a {
+          width: 80%;
+          background: url("https://spaces.w3schools.com/images/8uZPynIu-rQ_640_960.jpg");
+          color: rgba(37, 37, 116, 1) !important;
+          opacity: 0.8;
+          transition: 0.2s;
+        }
+
+        .links-container a:hover {
+          opacity: 1;
+          color: rgba(37, 37, 116, 1) !important;
+        }
+
+        .profession {
+          margin-top: 15px !important;
+        }
+
+        .profession span {
+          font-size: 14px;
+          background: url("https://spaces.w3schools.com/images/8uZPynIu-rQ_640_960.jpg");
+          color: #19194d;
+        }
+
+        .icons {
+          display: flex;
+          justify-content: center;
+          gap: 40px;
+        }
+
+        .icons a {
+          text-decoration: none;
+        }
+
+        .icons a svg {
+          fill: #9d9de1 !important;
+          transform: scale(1.5);
+        }
+
+        .border {
+          border: 3px ridge #9d9de1;
+        }
+
+        @media screen and (min-width: 768px) {
+          .link {
+            width: 100%;
+          }
+        }
+        @media screen and (min-width: 576px) {
+          .container {
+            max-width: 540px;
+          }
+
+          .profession span {
+            font-size: 24px;
+          }
+        }
+
+    </style>
+    <script src="https://unpkg.com/feather-icons@4.28.0/dist/feather.min.js"></script>
+  </head>
+  <body>
+    <!-- Content container -->
+    <div class="container">
+
+      <!-- Image and name container -->
+      <div class="w3-margin-top" style="text-align: center">
+        <div class="image w3-round"></div>
+        <p class="profession"><span class="w3-padding w3-margin w3-round border" style="font-weight: bolder;">Hey! Check my links!</span></p><br>
+      </div>
+
+        <div class="icons w3-padding">
+          <a href="#" target="_blank">
+            <i data-feather="facebook"></i>
+          </a>
+          <a href="#" target="_blank">
+            <i data-feather="instagram"></i>
+          </a>
+          <a href="#" target="_blank">
+            <i data-feather="tiktok"></i>
+          </a>
+        </div>
+
+      <!-- Links section 1 -->
+      <div class="links-container">
+        <a href="#" class="w3-button w3-round link border" target="_blank">MY BIO</a>
+        <a href="#" class="w3-button w3-round link border" target="_blank">MY MUSIC</a>
+        <a href="#" class="w3-button w3-round link border" target="_blank">MY SHOWS</a>
+        <a href="#" class="w3-button w3-round link border" target="_blank">MY AWARDS</a>
+      </div>
+      <!-- Footer. This section contains an ad for W3Schools Spaces. You can leave it to support us. -->
+      <footer class="w3-container w3-center w3-padding-48 w3-margin-top">
+        <a class="w3-margin-bottom" href="https://www.w3schools.com/spaces" title="This website was made with W3schools Spaces. Make your own free website today!" target="_blank">
+          <img style="filter: brightness(0) invert(1);" src="https://spaces.w3schools.com/logo_4x.png" alt="This website was made with W3schools Spaces. Make your own free website today!" width="50" height="50">
+        </a> 
+      <!-- End footer -->
+      </footer>
+    </div>
+    <script>
+      feather.replace()
+    </script>
+  </body>  
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profile | Phạm Trung Hiếu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS cho trang Portfolio */
+        :root {
+            --primary-color: #007bff; /* Xanh dương */
+            --secondary-color: #343a40; /* Xám đậm */
+            --background-color: #f8f9fa; /* Nền sáng */
+            --text-color: #495057;
+            --white-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: var(--white-color);
+            padding: 40px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: var(--secondary-color);
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        .section {
+            background-color: var(--white-color);
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .section h2 {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+        }
+
+        /* Giới thiệu */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .about-text {
+            flex-grow: 1;
+        }
+        .about-text h3 {
+            color: var(--primary-color);
+        }
+        .contact-info strong {
+            display: inline-block;
+            width: 100px;
+        }
+
+        /* Kinh nghiệm & Học vấn */
+        .timeline-item {
+            border-left: 2px solid var(--primary-color);
+            padding-left: 20px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '•';
+            position: absolute;
+            left: -10px;
+            top: 0;
+            color: var(--primary-color);
+            font-size: 1.5em;
+            background-color: var(--white-color);
+            padding: 0 5px;
+        }
+
+        .timeline-item h4 {
+            margin: 0 0 5px 0;
+            color: var(--secondary-color);
+        }
+
+        .timeline-item .date {
+            font-style: italic;
+            color: #6c757d;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .timeline-item p {
+            margin: 0;
+            font-size: 0.95em;
+        }
+
+        /* Kỹ năng */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background-color: var(--primary-color);
+            color: var(--white-color);
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: 500;
+            font-size: 0.9em;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>PHẠM TRUNG HIẾU</h1>
+            <p>Lập trình viên Full-Stack | Chuyên gia MERN Stack</p>
+        </header>
+
+        <div id="about" class="section">
+            <h2>Về Tôi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Tôi là Hiếu</h3>
+                    <p>Tôi là một lập trình viên **Full-Stack** giàu đam mê tại Thái Bình, Việt Nam. Tôi liên tục tự học hỏi và cải thiện kỹ năng lập trình. Tôi chuyên phát triển WebApp và Website bằng **MERN Stack** (MongoDB, Express.js, React, Node.js) và thích xây dựng các bản sao ứng dụng Full-Stack hoàn chỉnh.</p>
+                </div>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> trunghieu28092007@gmail.com</p>
+                    <p><strong>Nơi ở:</strong> Hà Nội, Việt Nam - 28092007</p>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none;">[Xem Resume]</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="skills" class="section">
+            <h2>Kỹ Năng & Khả Năng</h2>
+            <div class="skills-list">
+                <span class="skill-tag">MERN Stack</span>
+                <span class="skill-tag">JavaScript / React.js</span>
+                <span class="skill-tag">Node.js / Express.js</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Full-Stack Development</span>
+                <span class="skill-tag">WordPress</span>
+                <span class="skill-tag">SEO & Web Optimization</span>
+            </div>
+        </div>
+
+        <div id="education" class="section">
+            <h2>Học Vấn</h2>
+            <div class="timeline-item">
+                <h4>Công nghệ thông tin</h4>
+                <span class="date">2025 - 2029 | Đang học</span>
+                <p>Trường Đại học Đại Nam (DNU)</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Trung học phổ thông</h4>
+                <span class="date">2022 - 2025 | Đã hoàn thành</span>
+                <p>Trường THPT Xuân Khanh </p>
+            </div>
+        </div>
+
+        <div id="experience" class="section">
+            <h2>Kinh Nghiệm</h2>
+
+            <div class="timeline-item">
+                <h4>Lập trình viên Full Stack (Tự làm chủ)</h4>
+                <span class="date">Tháng 10/2025 - Hiện tại</span>
+                <p>Độc lập nghiên cứu, phát triển và duy trì các ứng dụng web Full-Stack, tập trung vào MERN Stack.</p>
+            </div>
+
+            <div class="timeline-item">
+                <p>Trường Đại học Đại Nam</p>
+            </div>
+             <div class="timeline-item">
+                <h4>Thực tập sinh Phát triển Web & Tối ưu hóa SEO</h4>
+                <span class="date">Tháng 3/2026 - Tháng 4/2026</span>
+                <p>Trường Đại học Đại Nam</p>
+            </div>
+            </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Phạm Trung Hiếu Portfolio. Thiết kế dựa trên nội dung tóm tắt.</p>
+    </footer>
+
+</body>
+</html>
+
